@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SOLE STYLE - Step Into Your Style</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav>
+            <h2>SOLE STYLE 👟</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="themeBtn">Dark Mode</button>
+
+            <span id="cart">Cart (0)</span>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HOME SECTION -->
+        <section id="home">
+
+            <div>
+                <h1>Welcome to SOLE STYLE</h1>
+
+                <h3 id="greeting"></h3>
+
+                <p>Step Into Your Style.</p>
+
+                <p>
+                    Discover comfortable, stylish and
+                    affordable shoes for everyone.
+                </p>
+
+                <a href="#products">
+                    <button>Shop Now</button>
+                </a>
+            </div>
+
+            <img src="images/shoes.jpg"
+                 alt="Stylish sports shoes">
+
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about">
+
+            <h2>About Our Brand</h2>
+
+            <p>
+                SOLE STYLE is a modern shoe brand.
+                We provide stylish, comfortable and
+                affordable footwear for everyone.
+            </p>
+
+            <h3>Why Choose Us?</h3>
+
+            <ul>
+                <li>Affordable prices</li>
+                <li>High quality shoes</li>
+                <li>Comfortable footwear</li>
+                <li>Latest fashion designs</li>
+            </ul>
+
+            <h3>How It Works</h3>
+
+            <ol>
+                <li>Choose your favourite shoes</li>
+                <li>Add shoes to cart</li>
+                <li>Contact us to place an enquiry</li>
+            </ol>
+
+        </section>
+
+        <!-- PRODUCTS SECTION -->
+        <section id="products">
+
+            <h2>Our Products</h2>
+
+            <p>Choose your favourite footwear!</p>
+
+            <div id="product-list" class="product-grid">
+                <!-- Products generated using JavaScript -->
+            </div>
+
+            <p id="cart-message"></p>
+
+        </section>
+
+        <!-- PRICING SECTION -->
+        <section id="pricing">
+
+            <h2>Our Price List</h2>
+
+            <table>
+
+                <caption>Shoe Size and Price Details</caption>
+
+                <tr>
+                    <th>Shoe Name</th>
+                    <th>Size</th>
+                    <th>Price</th>
+                </tr>
+
+                <tr>
+                    <td>Classic Sneakers</td>
+                    <td>6 - 9</td>
+                    <td>₹1299</td>
+                </tr>
+
+                <tr>
+                    <td>Sports Shoes</td>
+                    <td>6 - 10</td>
+                    <td>₹1499</td>
+                </tr>
+
+                <tr>
+                    <td>Formal Shoes</td>
+                    <td>7 - 10</td>
+                    <td>₹1799</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+        <!-- FIND US SECTION -->
+        <section id="find">
+
+            <h2>Find Us</h2>
+
+            <p>Visit us on Google Maps.</p>
+
+            <iframe
+                src="https://www.google.com/maps?q=Vijayawada&output=embed"
+                title="SOLE STYLE Location">
+            </iframe>
+
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact">
+
+            <h2>Contact Us</h2>
+
+            <p>Have questions? Send us an enquiry!</p>
+
+            <form id="contactForm">
+
+                <label for="name">Your Name:</label>
+                <input type="text" id="name"
+                       placeholder="Enter your name">
+
+                <label for="email">Email:</label>
+                <input type="email" id="email"
+                       placeholder="Enter your email">
+
+                <label for="message">Message:</label>
+                <textarea id="message"
+                          placeholder="Enter your message"></textarea>
+
+                <button type="submit">Submit</button>
+
+            </form>
+
+            <p id="form-message"></p>
+
+            <p>Email:
+                <a href="mailto:solestyle@example.com">
+                    Contact SOLE STYLE
+                </a>
+            </p>
+
+            <p>
+                <a href="https://www.instagram.com/"
+                   class="external-link" target="_blank">
+                    Instagram
+                </a>
+            </p>
+
+            <p>
+                <a href="https://www.linkedin.com/"
+                   class="external-link" target="_blank">
+                    LinkedIn
+                </a>
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>© <span id="year"></span> SOLE STYLE</p>
+
+        <p>Step Into Your Style.</p>
+
+        <a href="#home">Back to Top</a>
+
+    </footer>
+
+    <button id="topBtn">↑</button>
+
+</body>
+</html>
